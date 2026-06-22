@@ -1,0 +1,22 @@
+.toast.toastCustom {
+  width: auto;
+  white-space: nowrap;
+  right: 24px;
+}
+
+@media (max-width: 1200px) {
+  .toast.toastCustom {
+    right: 8px;
+  }
+}
+@media (max-width: 600px) {
+  .toast.toastCustom {
+    white-space: normal;
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .toast.toastCustom > *:nth-child(4) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
